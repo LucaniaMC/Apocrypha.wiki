@@ -14,6 +14,6 @@
 
 2 NPC
 
-5 Background objects
+5 Static Background objects
 
-20 Background
+10 - 20 Background
