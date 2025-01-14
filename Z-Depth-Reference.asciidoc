@@ -8,6 +8,8 @@
 
 -1 Effects behind foreground
 
+-5 Background elements
+
 0 Player
 
 1 NPC
