@@ -21,3 +21,5 @@ Camera System https://youtu.be/9dzBrLUIF8g
 Bumpy Tilemap Collider Fix https://youtu.be/hXUWld2yB84
 
 Pixel Perfect Render https://youtu.be/wHPo3vmoNi8, https://youtu.be/wHPo3vmoNi8
+
+Damage Flash Effect https://youtu.be/rq6yGh-piIU
