@@ -57,3 +57,23 @@ Clicks the block button to parry. Stuns any parried enemy and makes the player's
 **Player Knockback**
 
 Cancels all current player movement and knocks the player towards a set direction.
+
+**Health**
+
+An integer number that defaults to 100. Decreases when taking damage and increases when healed. The player dies if it drops to 0. Slowly regenerates when the player is out of combat.
+
+**Stamina**
+
+An integer number that defaults to 100. Decreases from dashing, blocking, and heavy attacks. Increases slowly when not performing any action that takes stamina.
+
+**Sitting**
+
+Togglable with a button. Canceled if the player performs any action or takes damage. The player regenerates health and stamina slightly faster when sitting.
+
+**Campfire**
+
+Checkpoints where players can respawn. Regenerates player health and stamina quickly if the player sits near a campfire. 
+
+**Altar**
+
+Checkpoint and fast travel.
