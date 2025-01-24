@@ -1,3 +1,7 @@
+# Player
+
+## Movement
+
 **Move**
 
 Move the player horizontally with a bit of smoothing. Turns the player when moving towards the opposite direction the player is facing.
@@ -20,7 +24,10 @@ If the player is sliding on a wall, it can jump from the wall.
 
 **Looking Up/Down**
 
-Holding the up/down button for a second while standing still makes the player look up/down. Moves the camera up/down to see further. Canceled if the player moves, jumps, or does anything else.
+Holding the up/down button for a second while standing still makes the player look up/down. Moves the camera up/down to see further. Canceled if the player moves, jumps, or does anything else. Moving does not reset the button hold timer, so the player can immediately look up again if it moves, as long as the button is held down.
+
+
+## Combat
 
 **Ground Attack**
 
@@ -57,6 +64,8 @@ Clicks the block button to parry. Stuns any parried enemy and makes the player's
 **Player Knockback**
 
 Cancels all current player movement and knocks the player towards a set direction.
+
+## Insert Title
 
 **Health**
 
