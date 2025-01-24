@@ -6,10 +6,6 @@ Move the player horizontally with a bit of smoothing. Turns the player when movi
 
 Jumps up to a certain height. Jump cut if the jump button is released. The player has more movement smoothing in the air.
 
-**Ground Attack**
-
-Press an attack button to attack. It damages all enemies in range. The player moves forward a bit if attacking on the ground, and cannot move or turn until the attack is finished. It should not move the player off an edge.
-
 **Dash**
 
 Press the dash button to dash towards the direction the player is facing for a short amount of time. The player is invincible during and shortly after the dash. Needs a cooldown before dashing again.
@@ -25,6 +21,10 @@ If the player is sliding on a wall, it can jump from the wall.
 **Looking Up/Down**
 
 Holding the up/down button for a second while standing still makes the player look up/down. Moves the camera up/down to see further. Canceled if the player moves, jumps, or does anything else.
+
+**Ground Attack**
+
+Press an attack button to attack. It damages all enemies in range. The player moves forward a bit if attacking on the ground, and cannot move or turn until the attack is finished. It should not move the player off an edge.
 
 **Up Attack**
 
