@@ -2,23 +2,23 @@
 
 ## Movement
 
-**Move**
+**Move** [Done]
 
 Move the player horizontally with a bit of smoothing. Turns the player when moving towards the opposite direction the player is facing.
 
-**Jump**
+**Jump** [Done]
 
 Jumps up to a certain height. Jump cut if the jump button is released. The player has more movement smoothing in the air.
 
-**Dash**
+**Dash** [Done]
 
 Press the dash button to dash towards the direction the player is facing for a short amount of time. The player is invincible during and shortly after the dash. Needs a cooldown before dashing again.
 
-**Wall slide**
+**Wall slide** [Done]
 
 If the player is touching a wall and falling down, it'll slowly slide down the wall.
 
-**Wall jump**
+**Wall jump** [Done]
 
 If the player is sliding on a wall, it can jump from the wall.
 
@@ -29,7 +29,7 @@ Holding the up/down button for a second while standing still makes the player lo
 
 ## Combat
 
-**Ground Attack**
+**Ground Attack** [Done]
 
 Press an attack button to attack. It damages all enemies in range. The player moves forward a bit if attacking on the ground, and cannot move or turn until the attack is finished. It should not move the player off an edge.
 
@@ -41,15 +41,15 @@ Up button + attack button, slashes upwards and damages all enemies in range.
 
 Press an attack button in midair performs an air attack. It is simialar to a ground attack but does not move the player horizontally. The player can move freely during the air attack. If the player hits any enemy, it stays in the air for a little bit.
 
-**Default Heavy Attack**
+**Default Charged Attack** [Done]
 
 Holds and releases the attack button to perform a heavy attack. The player moves forward and performs an attack with a much longer range. The player cannot move or turn until the attack is finished.
 
-**Up Heavy Attack**
+**Up Charged Attack**
 
 Holds and releases the attack button while holding the up button to perform an upward heavy attack. Launches enemies up in the air. The player cannot move or turn until the attack is finished.
 
-**Down Heavy Attack**
+**Down Charged Attack**
 
 Holds and releases the attack button while holding the down button to perform a downward heavy attack. Drops any enemy in the air to the ground. The player cannot move or turn until the attack is finished.
 
@@ -64,6 +64,10 @@ Clicks the block button to parry. Stuns any parried enemy and makes the player's
 **Player Knockback**
 
 Cancels all current player movement and knocks the player towards a set direction.
+
+**Damage**
+
+Decrease player health. It may or may not come with knockback.
 
 ## Insert Title
 
