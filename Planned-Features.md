@@ -33,9 +33,13 @@ Holding the up/down button for a second while standing still makes the player lo
 
 Press an attack button to attack. It damages all enemies in range. The player moves forward a bit if attacking on the ground, and cannot move or turn until the attack is finished. It should not move the player off an edge.
 
-**Up Attack**
+**Up Attack** [Done]
 
-Up button + attack button, slashes upwards and damages all enemies in range.
+Up button + attack button, slashes upwards, damages all enemies in range.
+
+**Down Attack** [Done]
+
+Down button + attack button, slashes downwards, damage all enemies in range.
 
 **Air Attack**
 
