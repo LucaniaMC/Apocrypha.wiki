@@ -43,7 +43,13 @@ Down button + attack button, slashes downwards, damage all enemies in range.
 
 **Air Attack**
 
-Press an attack button in midair performs an air attack. It is simialar to a ground attack but does not move the player horizontally. The player can move freely during the air attack. If the player hits any enemy, it stays in the air for a little bit.
+Press an attack button in midair performs an air attack. It is similar to a ground attack, but is shorter and does not move the player horizontally. The player can move freely during the air attack. If the player hits any enemy, it stays in the air for a little bit.
+
+**Air Up Attack**
+
+
+**Air Down Attack**
+
 
 **Default Charged Attack** [Done]
 
@@ -75,7 +81,7 @@ Decrease player health. It may or may not come with knockback.
 
 ## Insert Title
 
-**Health**
+**Health** [In Progress]
 
 An integer number that defaults to 100. Decreases when taking damage and increases when healed. The player dies if it drops to 0. Slowly regenerates when the player is out of combat.
 
@@ -83,7 +89,7 @@ An integer number that defaults to 100. Decreases when taking damage and increas
 
 An integer number that defaults to 100. Decreases from dashing, blocking, and heavy attacks. Increases slowly when not performing any action that takes stamina.
 
-**Sitting**
+**Sitting** [In Progress]
 
 Togglable with a button. Canceled if the player performs any action or takes damage. The player regenerates health and stamina slightly faster when sitting.
 
