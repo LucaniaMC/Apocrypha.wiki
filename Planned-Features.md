@@ -65,7 +65,9 @@ Holds and releases the attack button while holding the down button to perform a 
 
 **Weapons**
 
-Main hand and offhand weapons that are switchable.
+The player can equip different weapons each with their own move set.
+
+The player can have two weapons equipped, a main weapon and secondary weapon. They can be used by clicking main or secondary attack button.
 
 **Player Knockback**
 
