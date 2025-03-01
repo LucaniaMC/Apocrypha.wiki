@@ -14,7 +14,8 @@ PC
 
 ## Target Audience
 
-Age 13+, Metroidvania fans
+Age 13+
+Metroidvania fans
 
 ## Objective (WIP)
 
