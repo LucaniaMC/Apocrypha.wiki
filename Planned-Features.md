@@ -63,13 +63,9 @@ Holds and releases the attack button while holding the up button to perform an u
 
 Holds and releases the attack button while holding the down button to perform a downward heavy attack. Drops any enemy in the air to the ground. The player cannot move or turn until the attack is finished.
 
-**Blocking**
+**Weapons**
 
-Holds the block button to block. An enemy attack from the front will not damage the player when blocking.
-
-**Parrying**
-
-Clicks the block button to parry. Stuns any parried enemy and makes the player's next attack stronger.
+Main hand and offhand weapons that are switchable.
 
 **Player Knockback**
 
