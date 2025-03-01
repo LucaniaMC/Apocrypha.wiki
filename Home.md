@@ -23,7 +23,7 @@ Exploration, Combat, Story
 
 ## Art Style
 
-Low-Resolution Pixel Art
+Simple, Colorful, Low-Resolution Pixel Art
 
 ## Core Concept
 
