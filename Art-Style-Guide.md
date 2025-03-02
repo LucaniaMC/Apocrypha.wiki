@@ -1,67 +1,92 @@
 # Pixel Resolution
 
-320 x 180 pixels, fixed size
+Resolution: 320 x 180 pixels, fixed size and ratio
+
+Pixel per unit: 8 pixels
+
+Prioritize pixel consistency. No vector or high-res blended assets. 
+
+Avoid rotations as much as possible. Pixelate effects and rotations.
+
+Reference Style:
+* Celeste (Overall art direction, pixel resolution, shading, and animation principles)
+* Insignia & Isadora's Edge (Detailed open environment, creature design, color and shading style)
 
 # General
 
-Pixel, 8 pixels per unit, full RGB color
+Full RGB Color, no artificial restrictions on colors.
 
-Characters are outlined with a single color
+Shading
+* Flat shading, no gradients, dithering, or anti-aliasing.
+* Shadows can merge with outlines for a stronger silhouette.
+* Shadow areas have fewer details than lit areas.
+* Shading should have hue shifts from the base color.
+* Small characters and body parts should only have 1 shade for each color.
 
-Shading has hue differences from the base color
-
-Small characters and body parts should only have 1 shade for each color
-
-Flat shading style, no smoothing or gradient, less details in shadow areas
-
-Shadow areas can blend in with outlines
-
-Celeste is a good point of reference
+Outlining:
+* Characters have single-color outlines.
+* Objects and environment may or may not have outlines, depending on layer and importance (see Environment section).
 
 # Character Design
 
-All characters are anthropomorphic animals, on a continuum between mostly human with animal parts such as ears or tails, to fully quadrupedal animals
+All characters are anthropomorphic animals on a spectrum from human-like with animal features such as ears and tails, to fully quadrupedal animals.
 
-Characters usually have hair and fur. More human-like characters should have more distinction between hair and fur
+Characters usually have hair and fur. More human-like characters have more distinction between hair and fur.
 
-No faces on characters, except for glowing eyes. Shadow area where eyes should be
+Minimal facial features:
+* No faces on characters, except for glowing eyes. 
+* Shadow areas on face indicate where eyes should be.
+* Helmets/masks can have parts resembling eyes.
 
-Helmets/masks can have parts resembling eyes
+# Animation Principles
 
-# Animations
+Squash & stretch:
+* Moderate usage, primarily for large motions such as jumps, impacts, or exaggerated movement.
 
-Squish and stretch
+Subpixel Animation:
+* Encouraged for smoother movements, especially for small movements.
+* Reduced (or not at all) on faces to maintain clarity in focal points.
 
-Subpixel animation can be used on characters, except on faces (it makes focus points unclear).
+Smear Frames:
+* Can be used for large or intense movements (e.g., fast attacks, dashes).
+
+Frame Rate:
+* Varies for best results, rather than strictly following a set frames per seconds.
+
+Attacks:
+* Attack animations should be immediate, no in-between frames.
+* White trails indicate attack range and motion, ensuring hitboxes are visually clear.
 
 # Tilesets
 
-8x8 size
+Tile Size: 8×8 pixels.
 
-1-3 variations per tile
+Variations: Each tile should have 1–3 alternate versions for variety.
 
-Connective textures for
+Include seamless connective textures where necessary.
 
-Shadow areas should be outlined, light areas can have no outline
+Shadow areas should be outlined. Light areas can lack outlines for contrast.
 
 # Environment
 
-Do not need to follow the tileset grid
+Not Grid-Locked: Environmental elements are freeform and do not strictly follow the tileset grid.
 
-Realistic proportions
+Backgrounds lean toward simplified realism.
 
-Less to no outline
-
-Fades into background
+Outlines:
+* Foreground objects may have outlines depending on depth and importance.
+* Background elements can have less to no outline, fade into the background.
 
 # UI
 
-Pixel art deco, minimalistic, geometrical, flat colors, straight lines
+Pixel Art Deco: 
+* Minimalistic, geometric, clean, and elegant.
+* Use flat colors and straight lines. Avoid gradients and curves.
 
-https://piposchpatz.itch.io/ui-borders-art-deco-pixel-art
-
-https://www.gameuidatabase.com/gameData.php?id=1222
+Reference Materials:
+* https://piposchpatz.itch.io/ui-borders-art-deco-pixel-art
+* https://www.gameuidatabase.com/gameData.php?id=1222
 
 # Typography
 
-TBA
+Small pixel font, consistent with the game's pixel resolution.
