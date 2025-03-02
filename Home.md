@@ -31,7 +31,7 @@ Explore a kingdom that's slowly falling apart after a major war and inner turmoi
 
 # Core Gameplay Mechanics
 
-## Movement & Controls
+## Movement & Controls (WIP)
 
 TBA
 
@@ -59,3 +59,12 @@ Health - The health point for the player, default to 100. The player dies when i
 
 Stamina - A bar that drains when the player perform certain actions and slowly fill back up.
 
+## Level Design (WIP)
+
+Open, interconnected world separated into individual rooms. 
+
+Certain areas are inaccessible to the player, prompting the player to go around or unlock certain abilities. 
+
+## Progression (WIP)
+
+Unlock new abilities and upgrades 
