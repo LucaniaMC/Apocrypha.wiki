@@ -1,5 +1,9 @@
 # Overview
 
+## Title
+
+Apocrypha
+
 ## Gerne
 
 Side-scrolling action platformer, Metroidvania
@@ -15,7 +19,9 @@ PC
 ## Target Audience
 
 Age 13+
+Older Teenagers to adults
 Metroidvania fans
+Indie game communities
 
 ## Objective (WIP)
 
@@ -23,7 +29,7 @@ Exploration, Combat, Story
 
 ## Art Style
 
-Simple, Colorful, Low-Resolution Pixel Art
+Simple, Colorful, Low-Resolution Pixel Art. Visually appealing and dramatic. 
 
 ## Core Concept
 
