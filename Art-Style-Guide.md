@@ -59,6 +59,21 @@ Attacks:
 * Attack animations should be immediate, no in-between frames.
 * White trails indicate attack range and motion, ensuring hitboxes are visually clear.
 
+Anticipation:
+* Enemy attacks should always have visually distinct wind-ups to telegraph danger.
+* Player attacks are usually immediate, with at most 1 frame of wind-up.
+* Slower weapons may have longer wind-ups, adding weight and impact to attacks.
+
+Hit Effects:
+When hit, characters briefly flash to provide feedback.
+* Player flashes red when taking damage.
+* Enemies flash white when hit.
+* Larger enemies have weaker flashes to avoid excessive visual noise (thanks Smash).
+
+Hit Pause:
+* When the player gets hit, the game briefly freezes to allow time for reaction.
+* Not applied to player attacks to keep combat fast and responsive.
+
 # Tilesets
 
 Tile Size: 8×8 pixels.
