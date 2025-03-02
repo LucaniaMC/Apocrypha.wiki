@@ -12,7 +12,7 @@ Unity
 
 # Releasing Platform 
 
-PC
+PC (More to be decided)
 
 # Target Audience
 
