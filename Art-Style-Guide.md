@@ -8,6 +8,8 @@ Prioritize pixel consistency. No vector or high-res blended assets.
 
 Avoid rotations as much as possible. Pixelate effects and rotations.
 
+Uses small, well-defined pixel clusters rather than single-pixel details.
+
 Reference Style:
 * Celeste (Overall art direction, pixel resolution, shading, and animation principles)
 * Insignia & Isadora's Edge (Detailed open environment, creature design, color and shading style)
@@ -83,7 +85,7 @@ Hit Pause:
 
 # Tilesets
 
-Tile Size: 8×8 pixels.
+Tile Size: 8×8 pixels, often blended together to form larger, seamless structures.
 
 Variations: Each tile should have 1–3 alternate versions for variety.
 
@@ -95,7 +97,11 @@ Shadow areas should be outlined. Light areas can lack outlines for contrast.
 
 Environmental elements are freeform and do not strictly follow the tileset grid.
 
+Foregrounds have higher contrast, while backgrounds fade into atmospheric perspective.
+
 Backgrounds lean toward simplified realism.
+
+Multiple layers of parallax scrolling to provide depth.
 
 Outlines:
 * Foreground objects may have outlines depending on depth and importance.
