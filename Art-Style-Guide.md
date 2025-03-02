@@ -101,6 +101,11 @@ Foregrounds have higher contrast, while backgrounds fade into atmospheric perspe
 
 Backgrounds lean toward simplified realism.
 
+Lighter on the edges, and darker in the middle.
+* Outer layers: Most amount of details
+* Second layers: Less detail or no detail, transition between outer and inner layers.
+* Inner layers: no details at all.
+
 Multiple layers of parallax scrolling to provide depth.
 
 Outlines:
