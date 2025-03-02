@@ -40,6 +40,8 @@ Minimal facial features:
 
 # Animation Principles
 
+Fluid but clean, easy to follow in combat and action sequences. 
+
 Squash & stretch:
 * Moderate usage, primarily for large motions such as jumps, impacts, or exaggerated movement.
 
