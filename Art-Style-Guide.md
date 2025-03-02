@@ -116,7 +116,7 @@ Outlines:
 
 Pixel Art Deco: 
 * Minimalistic, geometric, clean, and elegant.
-* Use flat colors and straight lines. Avoid gradients and curves.
+* Use flat colors and straight lines. Avoid excessive gradients and curves.
 
 Reference Materials:
 * https://piposchpatz.itch.io/ui-borders-art-deco-pixel-art
