@@ -93,6 +93,11 @@ Seamless connective textures.
 
 Shadow areas should be outlined. Light areas can lack outlines for contrast.
 
+Lighter on the edges, and darker in the middle.
+* Outer layers: Most amount of details
+* Second layers: Less detail or no detail, transition between outer and inner layers.
+* Inner layers: no details at all.
+
 # Environment
 
 Environmental elements are freeform and do not strictly follow the tileset grid.
@@ -100,11 +105,6 @@ Environmental elements are freeform and do not strictly follow the tileset grid.
 Foregrounds have higher contrast, while backgrounds fade into atmospheric perspective.
 
 Backgrounds lean toward simplified realism.
-
-Lighter on the edges, and darker in the middle.
-* Outer layers: Most amount of details
-* Second layers: Less detail or no detail, transition between outer and inner layers.
-* Inner layers: no details at all.
 
 Multiple layers of parallax scrolling to provide depth.
 
