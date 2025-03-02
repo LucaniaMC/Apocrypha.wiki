@@ -65,6 +65,7 @@ Anticipation:
 * Slower weapons may have longer wind-ups, adding weight and impact to attacks.
 
 Hit Effects:
+
 When hit, characters briefly flash to provide feedback.
 * Player flashes red when taking damage.
 * Enemies flash white when hit.
