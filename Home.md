@@ -31,7 +31,7 @@ Colorful, expressive low-resolution pixel style. Featuring simple characters, an
 
 # Core Concept
 
-Explore a kingdom that's slowly falling apart after a major war and inner turmoil. 
+Explore a kingdom that's falling apart after a major war and inner turmoil. 
 
 # Monetization
 
