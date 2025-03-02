@@ -33,10 +33,16 @@ All characters are anthropomorphic animals on a spectrum from human-like with an
 
 Characters usually have hair and fur. More human-like characters have more distinction between hair and fur.
 
-Minimal facial features:
-* No faces on characters, except for glowing eyes. 
+Minimal facial features for in-game sprites:
+* No eyes on characters, except for glowing eyes. 
 * Shadow areas on face indicate where eyes should be.
 * Helmets/masks can have parts resembling eyes.
+* Larger characters can have visible mouth and/or nose.
+* Characters' mouth might not be visible when idle, but visible during aminations such as talking.
+
+Mode details for large UI portraits:
+* Mouth and nose (if applicable) should be visible at all times.
+* No eyes.
 
 # Animation Principles
 
