@@ -71,7 +71,7 @@ Shadow areas should be outlined. Light areas can lack outlines for contrast.
 
 # Environment
 
-Not Grid-Locked: Environmental elements are freeform and do not strictly follow the tileset grid.
+Environmental elements are freeform and do not strictly follow the tileset grid.
 
 Backgrounds lean toward simplified realism.
 
