@@ -27,7 +27,7 @@ Exploration, Combat, Story
 
 # Art Style
 
-Colorful, expressive low-resolution pixel style. Featuring simple characters with strong silhouettes, and environments rich with details and atmospheric depth. (See Art Style Guide)
+Colorful, expressive low-resolution pixel style. Featuring simple characters, and complex environments rich with details and depth. (See Art Style Guide)
 
 # Core Concept
 
