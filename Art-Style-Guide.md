@@ -8,8 +8,6 @@ Prioritize pixel consistency. No vector or high-res blended assets.
 
 Avoid rotations as much as possible. Pixelate effects and rotations.
 
-Uses small, well-defined pixel clusters rather than single-pixel details.
-
 Reference Style:
 * Celeste (Overall art direction, pixel resolution, shading, and animation principles)
 * Insignia & Isadora's Edge (Detailed open environment, creature design, color and shading style)
@@ -19,7 +17,7 @@ Reference Style:
 Full RGB Color, no artificial restrictions on colors.
 
 Shading
-* Flat shading, no gradients, dithering, or anti-aliasing.
+* Flat shading, no gradients, dithering, or anti-aliasing. Uses small, well-defined pixel clusters rather than single-pixel details.
 * Shadows can merge with outlines for a stronger silhouette.
 * Shadow areas have fewer details than lit areas.
 * Shading should have hue shifts from the base color.
@@ -51,14 +49,14 @@ Mode details for large UI portraits:
 Fluid, smooth, but also clean, easy to follow in combat and action sequences. 
 
 Squash & stretch:
-* Moderate usage, primarily for large motions such as jumps, impacts, or exaggerated movement.
+* Moderate usage, primarily for large motions such as jumps and impacts.
 
 Subpixel Animation:
 * Encouraged for smoother movements, especially for small movements.
-* Reduced (or not at all) on faces to maintain clarity in focal points.
+* Reduced (or not at all) on faces and other points of focus to maintain clarity.
 
 Smear Frames:
-* Can be used for large or intense movements (e.g., fast attacks, dashes).
+* Can be used for large or intense movements.
 
 Frame Rate:
 * Varies for best results, rather than strictly following a set frames per seconds.
@@ -78,6 +76,8 @@ When hit, characters briefly flash to provide feedback.
 * Player flashes red when taking damage.
 * Enemies flash white when hit.
 * Larger enemies have weaker flashes to avoid excessive visual noise (thanks Smash).
+
+A hit FX is also played on top of attacked enemies. 
 
 Hit Pause:
 * When the player gets hit, the game briefly freezes to allow time for reaction.
