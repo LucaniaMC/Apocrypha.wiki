@@ -1,36 +1,38 @@
-# Overview
-
-## Title
+# Game Title
 
 Apocrypha
 
-## Gerne
+# Gerne
 
 Side-scrolling action platformer, Metroidvania
 
-## Engine
+# Engine
 
 Unity
 
-## Releasing Platform 
+# Releasing Platform 
 
 PC
 
-## Target Audience
+# Target Audience
 
 Age 13+
 Older Teenagers to adults
 Metroidvania fans
 Indie game communities
 
-## Objective (WIP)
+# Objective (WIP)
 
 Exploration, Combat, Story
 
-## Art Style
+# Art Style
 
 Simple, Colorful, Low-Resolution Pixel Art. Visually appealing and dramatic. 
 
-## Core Concept
+# Core Concept
 
 Explore a kingdom that's slowly falling apart after a major war and inner turmoil. 
+
+# Monetization
+
+Kickstarter, Patreon, Pay to Play
