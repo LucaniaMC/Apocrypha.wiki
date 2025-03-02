@@ -1,49 +1,61 @@
-# Default Inputs
+# Player Input
 
-W - Up
+## Movement
 
-A - Left
+Move left - A
 
-S - Down
+Move right - D
 
-D - Right
+Look Up - W
 
-Space - Jump
+Look down/Descend - S
 
-Shift - Dash
+Jump - Space
 
-Mouse Left (Click, Hold, Release) - Main Weapon Attack
+Glide - Space (hold while airborne) (Player can choose between hold and toggle in settings)
 
-Mouse Right (Click, Hold, Release) - Secondary Weapon Attack
+Dash - Shift
+
+## Combat
+
+Main Weapon Attack - Mouse Left (Click, Hold, Release)
+
+Secondary Weapon Attack - Mouse Right (Click, Hold, Release)
+
+## Menu
+
+Inventory/Map - Tab
+
+Menu - Esc
 
 # Weapon Types
 
 ## Sword
 
-Mouse Click - Default Attack
+Default Attack - Mouse Click
 
-Mouse Click + Up - Up Attack
+Up Attack - Mouse Click + Up
 
-Mouse Click + Down - Down Attack
+Down Attack - Mouse Click + Down
 
-Mouse Hold - Charge Attack
+Charing Attack - Mouse Hold
 
-Mouse Release + Charge Attack Filled - Charge Attack
+Charge Attack + Mouse Release + Charge Attack Filled
 
 ## Shield
 
-Any Mouse Click - Parry
+Parry - Mouse Click
 
-Mouse Hold - Block
+Block - Mouse Hold
 
 ## Spear
 
-Mouse Click - Default Attack
+Default Attack - Mouse Click
 
-Mouse Click + Up - Up Attack
+Up Attack - Mouse Click + Up
 
-Mouse Click + Down - Down Attack
+Down Attack - Mouse Click + Down
 
-Mouse Hold - Charge Attack
+Charing Attack - Mouse Hold
 
-Mouse Release + Charge Attack Filled - Charge Attack
+Charge Attack + Mouse Release + Charge Attack Filled
