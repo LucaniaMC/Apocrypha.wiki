@@ -17,8 +17,11 @@ PC (More to be decided)
 # Target Audience
 
 Age 13+
+
 Older Teenagers to adults
+
 Metroidvania fans
+
 Indie game communities
 
 # Objective (WIP)
