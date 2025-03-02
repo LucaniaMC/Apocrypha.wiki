@@ -65,7 +65,7 @@ Tile Size: 8×8 pixels.
 
 Variations: Each tile should have 1–3 alternate versions for variety.
 
-Include seamless connective textures where necessary.
+Seamless connective textures.
 
 Shadow areas should be outlined. Light areas can lack outlines for contrast.
 
