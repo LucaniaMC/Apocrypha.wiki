@@ -8,7 +8,7 @@ TBA
 
 Health - The health point for the player, default to 100. The player dies when it drops to 0, and respawns at the latest checkpoint. The player slowly heals over time when not in combat and not taking damage.
 
-Stamina - A bar that drains when the player perform certain actions and slowly fill back up.
+Stamina - Defaults to 100. Decreases from dashing, blocking, and heavy attacks. Increases slowly when not performing any action that takes stamina.
 
 ## Checkpoints
 
